@@ -15,9 +15,18 @@ def calculate_metrics(y_true, y_pred):
     """Изчислява метриките за един модел."""
 
     accuracy = accuracy_score(y_true, y_pred)
-    precision = precision_score(y_true, y_pred, zero_division=0)
-    recall = recall_score(y_true, y_pred, zero_division=0)
-    f1 = f1_score(y_true, y_pred, zero_division=0)
+
+    precision = precision_score(
+        y_true, y_pred, pos_label=1, zero_division=0
+    )
+
+    recall = recall_score(
+        y_true, y_pred, pos_label=1, zero_division=0
+    )
+
+    f1 = f1_score(
+        y_true, y_pred, pos_label=1, zero_division=0
+    )
 
     tn, fp, fn, tp = confusion_matrix(
         y_true, y_pred, labels=[0, 1]
@@ -47,7 +56,7 @@ def main():
         project_root
         / "results"
         / "predictions"
-        / "standardized_predictions.csv"
+        / "standardized_predictions_all_models.csv"
     )
 
     output_dir = project_root / "results" / "metrics"
