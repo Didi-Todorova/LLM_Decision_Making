@@ -59,8 +59,8 @@ CATEGORY_MAPPINGS = {
     },
     "Attribute12": {
         "A121": "Real estate",
-        "A122": "Building society savings agreement or life insurance",
-        "A123": "Car or other property",
+        "A122": "Building society savings agreement or life insurance, if no real estate",
+        "A123": "Car or other property not included in savings accounts, if neither real estate nor A122 applies",
         "A124": "Unknown property or no property"
     },
     "Attribute14": {
@@ -77,7 +77,7 @@ CATEGORY_MAPPINGS = {
         "A171": "Unemployed or unskilled non-resident",
         "A172": "Unskilled resident worker",
         "A173": "Skilled employee or official",
-        "A174": "Management, self-employed or highly qualified employee"
+        "A174": "Management, self-employed, highly qualified employee or officer"
     },
     "Attribute19": {
         "A191": "No telephone registered",
@@ -98,7 +98,7 @@ NUMERIC_FEATURES = {
     "Attribute11": ("Duration at current residence", "years"),
     "Attribute13": ("Age", "years"),
     "Attribute16": ("Number of existing credits at this bank", ""),
-    "Attribute18": ("Number of people supported financially", "")
+    "Attribute18": ("Number of people the applicant is liable to support", "")
 }
 
 
@@ -124,6 +124,25 @@ def convert_record_to_text(record):
 
     return "\n".join(lines)
 
+def validate_text_files(train_output, test_output):
+    print("\nПроверка на текстовите файлове...")
+
+    assert len(train_output) == 800
+    assert len(test_output) == 200
+
+    assert train_output["sample_id"].is_unique
+    assert test_output["sample_id"].is_unique
+
+    assert train_output["profile_text"].notna().all()
+    assert test_output["profile_text"].notna().all()
+
+    assert set(train_output["sample_id"]).isdisjoint(
+        set(test_output["sample_id"])
+    )
+
+    assert set(train_output["target_label"].unique()) == {"good", "bad"}
+
+    print("Всички проверки преминаха успешно!")
 
 def main():
     project_root = Path(__file__).resolve().parents[1]
@@ -149,6 +168,7 @@ def main():
         })
     })
 
+
     print("Преобразуване на тестовите записи...")
 
     test_output = pd.DataFrame({
@@ -157,6 +177,8 @@ def main():
             convert_record_to_text, axis=1
         )
     })
+
+    validate_text_files(train_output, test_output)
 
     train_output.to_csv(
         output_dir / "train_text.csv",

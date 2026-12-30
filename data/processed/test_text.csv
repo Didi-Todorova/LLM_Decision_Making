@@ -19,7 +19,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 36 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 129,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Critical account or other credits at another bank
@@ -28,10 +28,10 @@ sample_id,profile_text
 - Attribute7: Unemployed
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 12 months
@@ -40,7 +40,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 34 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 290,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Previous delays in repayment
@@ -61,7 +61,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 48 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 217,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: No previous credits or all previous credits paid back duly
@@ -70,7 +70,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: Other installment plan with a bank
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -82,7 +82,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 31 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 967,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Critical account or other credits at another bank
@@ -91,7 +91,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Unskilled resident worker
@@ -103,7 +103,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 23 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 347,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Critical account or other credits at another bank
@@ -124,7 +124,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 23 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 538,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Critical account or other credits at another bank
@@ -133,7 +133,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -145,7 +145,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 37 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 48,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -154,7 +154,7 @@ sample_id,profile_text
 - Attribute7: Unemployed
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Unemployed or unskilled non-resident
@@ -166,7 +166,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 23 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 113,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -187,7 +187,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 28 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 876,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Critical account or other credits at another bank
@@ -196,7 +196,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -208,7 +208,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 40 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 47,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -217,7 +217,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -229,7 +229,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 39 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 669,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Critical account or other credits at another bank
@@ -238,7 +238,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: Co-applicant
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Skilled employee or official
@@ -250,7 +250,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 43 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 235,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -271,7 +271,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 42 years
 - Number of existing credits at this bank: 3
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 725,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -292,7 +292,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 21 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 762,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Critical account or other credits at another bank
@@ -313,7 +313,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 24 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 431,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -334,7 +334,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 74 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 188,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Critical account or other credits at another bank
@@ -343,7 +343,7 @@ sample_id,profile_text
 - Attribute7: Unemployed
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Lives in housing free of charge
 - Attribute17: Unemployed or unskilled non-resident
@@ -355,7 +355,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 68 years
 - Number of existing credits at this bank: 3
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 260,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -376,7 +376,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 57 years
 - Number of existing credits at this bank: 3
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 572,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -385,7 +385,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Male, single
 - Attribute10: Co-applicant
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -397,7 +397,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 38 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 682,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -418,7 +418,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 37 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 515,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -427,7 +427,7 @@ sample_id,profile_text
 - Attribute7: Employed for less than one year
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -439,7 +439,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 54 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 878,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -448,7 +448,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -460,7 +460,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 28 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 413,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -469,10 +469,10 @@ sample_id,profile_text
 - Attribute7: Unemployed
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: Other installment plan with a store
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 12 months
@@ -481,7 +481,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 42 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 571,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -502,7 +502,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 23 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 802,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Critical account or other credits at another bank
@@ -523,7 +523,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 48 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 780,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -532,7 +532,7 @@ sample_id,profile_text
 - Attribute7: Unemployed
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -544,7 +544,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 67 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 160,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -565,7 +565,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 34 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 563,"Credit applicant profile:
 - Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
 - Attribute3: Previous delays in repayment
@@ -574,7 +574,7 @@ sample_id,profile_text
 - Attribute7: Employed for less than one year
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: Other installment plan with a bank
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -586,7 +586,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 29 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 684,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -607,7 +607,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 47 years
 - Number of existing credits at this bank: 3
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 86,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -619,7 +619,7 @@ sample_id,profile_text
 - Attribute12: Real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 12 months
@@ -628,7 +628,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 29 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 552,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: All credits at this bank paid back duly
@@ -637,7 +637,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: Other installment plan with a bank
 - Attribute15: Owns housing
 - Attribute17: Unskilled resident worker
@@ -649,7 +649,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 45 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 330,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -658,7 +658,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -670,7 +670,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 28 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 123,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -691,7 +691,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 24 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 888,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -700,7 +700,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -712,7 +712,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 23 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 672,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -721,7 +721,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -733,7 +733,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 31 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 679,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -754,7 +754,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 64 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 339,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -763,7 +763,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -775,7 +775,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 28 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 12,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -784,7 +784,7 @@ sample_id,profile_text
 - Attribute7: Employed for less than one year
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Skilled employee or official
@@ -796,7 +796,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 24 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 22,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -817,7 +817,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 44 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 819,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -826,10 +826,10 @@ sample_id,profile_text
 - Attribute7: Unemployed
 - Attribute9: Male, divorced or separated
 - Attribute10: Co-applicant
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: No telephone registered
 - Attribute20: Foreign worker: yes
 - Credit duration: 36 months
@@ -838,7 +838,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 43 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 859,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -847,7 +847,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -859,7 +859,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 29 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 274,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -880,7 +880,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 28 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 318,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -889,7 +889,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Unskilled resident worker
@@ -901,7 +901,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 48 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 374,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -913,7 +913,7 @@ sample_id,profile_text
 - Attribute12: Unknown property or no property
 - Attribute14: Other installment plan with a bank
 - Attribute15: Lives in housing free of charge
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 60 months
@@ -922,7 +922,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 63 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 730,"Credit applicant profile:
 - Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
 - Attribute3: Critical account or other credits at another bank
@@ -943,7 +943,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 36 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 934,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -952,7 +952,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -964,7 +964,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 42 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 832,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -973,7 +973,7 @@ sample_id,profile_text
 - Attribute7: Employed for less than one year
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Skilled employee or official
@@ -985,7 +985,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 23 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 740,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: No previous credits or all previous credits paid back duly
@@ -994,7 +994,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Unskilled resident worker
@@ -1006,7 +1006,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 26 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 278,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -1015,7 +1015,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, divorced or separated
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Unskilled resident worker
@@ -1027,7 +1027,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 49 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 436,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -1048,7 +1048,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 25 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 7,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -1057,7 +1057,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -1069,7 +1069,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 53 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 277,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -1078,7 +1078,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -1090,7 +1090,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 26 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 331,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Critical account or other credits at another bank
@@ -1102,7 +1102,7 @@ sample_id,profile_text
 - Attribute12: Unknown property or no property
 - Attribute14: No other installment plans
 - Attribute15: Lives in housing free of charge
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 24 months
@@ -1111,7 +1111,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 75 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 2,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -1132,7 +1132,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 22 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 167,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -1141,7 +1141,7 @@ sample_id,profile_text
 - Attribute7: Unemployed
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -1153,7 +1153,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 33 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 797,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -1162,7 +1162,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Lives in housing free of charge
 - Attribute17: Skilled employee or official
@@ -1174,7 +1174,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 51 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 474,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -1183,10 +1183,10 @@ sample_id,profile_text
 - Attribute7: Unemployed
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 6 months
@@ -1195,7 +1195,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 36 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 139,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Critical account or other credits at another bank
@@ -1216,7 +1216,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 35 years
 - Number of existing credits at this bank: 3
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 200,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Previous delays in repayment
@@ -1228,7 +1228,7 @@ sample_id,profile_text
 - Attribute12: Unknown property or no property
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 18 months
@@ -1237,7 +1237,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 40 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 841,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -1246,7 +1246,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -1258,7 +1258,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 29 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 937,"Credit applicant profile:
 - Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
 - Attribute3: Existing credits paid back duly
@@ -1279,7 +1279,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 28 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 854,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: All credits at this bank paid back duly
@@ -1300,7 +1300,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 32 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 44,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Critical account or other credits at another bank
@@ -1309,7 +1309,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Male, married or widowed
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Skilled employee or official
@@ -1321,7 +1321,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 24 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 432,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -1330,10 +1330,10 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, single
 - Attribute10: Co-applicant
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: Other installment plan with a bank
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 24 months
@@ -1342,7 +1342,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 29 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 648,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -1351,7 +1351,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -1363,7 +1363,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 26 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 384,"Credit applicant profile:
 - Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
 - Attribute3: Existing credits paid back duly
@@ -1384,7 +1384,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 26 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 804,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -1393,7 +1393,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -1405,7 +1405,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 35 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 818,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -1414,7 +1414,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Skilled employee or official
@@ -1426,7 +1426,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 24 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 916,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: No previous credits or all previous credits paid back duly
@@ -1435,10 +1435,10 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: Other installment plan with a bank
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: no
 - Credit duration: 48 months
@@ -1447,7 +1447,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 32 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 142,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -1459,7 +1459,7 @@ sample_id,profile_text
 - Attribute12: Unknown property or no property
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 36 months
@@ -1468,7 +1468,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 30 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 237,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -1477,7 +1477,7 @@ sample_id,profile_text
 - Attribute7: Unemployed
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Unemployed or unskilled non-resident
@@ -1489,7 +1489,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 23 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 945,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -1498,7 +1498,7 @@ sample_id,profile_text
 - Attribute7: Employed for less than one year
 - Attribute9: Female, divorced, separated or married
 - Attribute10: Guarantor
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Skilled employee or official
@@ -1510,7 +1510,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 46 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 434,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -1531,7 +1531,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 33 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 464,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -1540,7 +1540,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -1552,7 +1552,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 38 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 932,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -1561,7 +1561,7 @@ sample_id,profile_text
 - Attribute7: Employed for less than one year
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -1573,7 +1573,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 22 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 507,"Credit applicant profile:
 - Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
 - Attribute3: Critical account or other credits at another bank
@@ -1582,7 +1582,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -1594,7 +1594,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 36 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 800,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -1615,7 +1615,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 35 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 229,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -1624,7 +1624,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -1636,7 +1636,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 22 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 236,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -1645,10 +1645,10 @@ sample_id,profile_text
 - Attribute7: Unemployed
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: Other installment plan with a store
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: No telephone registered
 - Attribute20: Foreign worker: yes
 - Credit duration: 24 months
@@ -1657,7 +1657,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 30 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 609,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -1678,7 +1678,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 33 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 529,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -1687,7 +1687,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, divorced or separated
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Skilled employee or official
@@ -1699,7 +1699,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 31 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 683,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Previous delays in repayment
@@ -1720,7 +1720,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 33 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 654,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Previous delays in repayment
@@ -1729,10 +1729,10 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 36 months
@@ -1741,7 +1741,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 42 years
 - Number of existing credits at this bank: 4
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 533,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Previous delays in repayment
@@ -1762,7 +1762,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 41 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 172,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -1783,7 +1783,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 26 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 666,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -1795,7 +1795,7 @@ sample_id,profile_text
 - Attribute12: Unknown property or no property
 - Attribute14: Other installment plan with a bank
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 24 months
@@ -1804,7 +1804,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 27 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 525,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -1825,7 +1825,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 26 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 380,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -1834,7 +1834,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Unskilled resident worker
@@ -1846,7 +1846,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 52 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 549,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: All credits at this bank paid back duly
@@ -1867,7 +1867,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 24 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 542,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Previous delays in repayment
@@ -1888,7 +1888,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 60 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 939,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -1909,7 +1909,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 42 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 338,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -1918,7 +1918,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Skilled employee or official
@@ -1930,7 +1930,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 24 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 664,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Previous delays in repayment
@@ -1939,10 +1939,10 @@ sample_id,profile_text
 - Attribute7: Unemployed
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: Other installment plan with a store
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 6 months
@@ -1951,7 +1951,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 35 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 855,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Previous delays in repayment
@@ -1960,7 +1960,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -1972,7 +1972,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 45 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 309,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -1993,7 +1993,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 24 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 663,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -2014,7 +2014,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 50 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 833,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: No previous credits or all previous credits paid back duly
@@ -2023,7 +2023,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Skilled employee or official
@@ -2035,7 +2035,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 29 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 193,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -2044,7 +2044,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -2056,7 +2056,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 36 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 805,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -2077,7 +2077,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 24 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 283,"Credit applicant profile:
 - Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
 - Attribute3: All credits at this bank paid back duly
@@ -2086,7 +2086,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: Other installment plan with a bank
 - Attribute15: Owns housing
 - Attribute17: Unskilled resident worker
@@ -2098,7 +2098,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 49 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 116,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -2119,7 +2119,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 47 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 373,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -2140,7 +2140,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 23 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 857,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -2149,7 +2149,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -2161,7 +2161,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 40 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 845,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -2170,7 +2170,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: Other installment plan with a bank
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -2182,7 +2182,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 47 years
 - Number of existing credits at this bank: 3
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 716,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -2191,7 +2191,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -2203,7 +2203,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 63 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 84,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -2224,7 +2224,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 58 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 846,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -2233,7 +2233,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -2245,7 +2245,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 35 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 710,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -2266,7 +2266,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 37 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 39,"Credit applicant profile:
 - Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
 - Attribute3: Existing credits paid back duly
@@ -2275,7 +2275,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -2287,7 +2287,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 37 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 599,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -2296,7 +2296,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: Other installment plan with a bank
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -2308,7 +2308,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 31 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 305,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -2329,7 +2329,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 44 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 191,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -2338,10 +2338,10 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 24 months
@@ -2350,7 +2350,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 54 years
 - Number of existing credits at this bank: 3
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 659,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: No previous credits or all previous credits paid back duly
@@ -2359,7 +2359,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -2371,7 +2371,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 28 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 220,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -2380,7 +2380,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -2392,7 +2392,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 64 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 718,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -2404,7 +2404,7 @@ sample_id,profile_text
 - Attribute12: Unknown property or no property
 - Attribute14: No other installment plans
 - Attribute15: Lives in housing free of charge
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 18 months
@@ -2413,7 +2413,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 32 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 90,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: No previous credits or all previous credits paid back duly
@@ -2434,7 +2434,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 28 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 195,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -2443,7 +2443,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, single
 - Attribute10: Guarantor
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Skilled employee or official
@@ -2455,7 +2455,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 21 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 134,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -2476,7 +2476,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 47 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 456,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -2488,7 +2488,7 @@ sample_id,profile_text
 - Attribute12: Unknown property or no property
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 24 months
@@ -2497,7 +2497,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 29 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 665,"Credit applicant profile:
 - Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
 - Attribute3: Critical account or other credits at another bank
@@ -2506,7 +2506,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Unskilled resident worker
@@ -2518,7 +2518,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 50 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 794,"Credit applicant profile:
 - Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
 - Attribute3: Existing credits paid back duly
@@ -2539,7 +2539,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 51 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 130,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Critical account or other credits at another bank
@@ -2560,7 +2560,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 29 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 143,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -2569,10 +2569,10 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: No telephone registered
 - Attribute20: Foreign worker: yes
 - Credit duration: 27 months
@@ -2581,7 +2581,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 27 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 658,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -2590,7 +2590,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: Other installment plan with a store
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -2602,7 +2602,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 37 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 478,"Credit applicant profile:
 - Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
 - Attribute3: Existing credits paid back duly
@@ -2611,7 +2611,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: Other installment plan with a bank
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -2623,7 +2623,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 25 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 807,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -2644,7 +2644,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 26 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 699,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -2653,7 +2653,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -2665,7 +2665,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 24 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 621,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Critical account or other credits at another bank
@@ -2674,7 +2674,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -2686,7 +2686,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 27 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 348,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -2707,7 +2707,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 23 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 258,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: All credits at this bank paid back duly
@@ -2728,7 +2728,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 29 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 71,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -2737,7 +2737,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: Other installment plan with a bank
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -2749,7 +2749,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 30 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 405,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Previous delays in repayment
@@ -2758,7 +2758,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -2770,7 +2770,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 43 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 396,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Previous delays in repayment
@@ -2791,7 +2791,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 32 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 222,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -2800,7 +2800,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: Other installment plan with a bank
 - Attribute15: Rents housing
 - Attribute17: Skilled employee or official
@@ -2812,7 +2812,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 23 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 595,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: All credits at this bank paid back duly
@@ -2821,10 +2821,10 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: Other installment plan with a store
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 24 months
@@ -2833,7 +2833,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 40 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 752,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -2842,7 +2842,7 @@ sample_id,profile_text
 - Attribute7: Employed for less than one year
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Unskilled resident worker
@@ -2854,7 +2854,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 23 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 795,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -2875,7 +2875,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 32 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 801,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -2896,7 +2896,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 54 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 803,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Critical account or other credits at another bank
@@ -2905,7 +2905,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -2917,7 +2917,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 24 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 588,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -2926,7 +2926,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, single
 - Attribute10: Guarantor
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Unskilled resident worker
@@ -2938,7 +2938,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 21 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 466,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -2959,7 +2959,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 63 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 954,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -2968,10 +2968,10 @@ sample_id,profile_text
 - Attribute7: Unemployed
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 36 months
@@ -2980,7 +2980,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 26 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 773,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -2989,10 +2989,10 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 21 months
@@ -3001,7 +3001,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 36 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 891,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Critical account or other credits at another bank
@@ -3010,10 +3010,10 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: Other installment plan with a store
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 27 months
@@ -3022,7 +3022,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 43 years
 - Number of existing credits at this bank: 4
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 692,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -3043,7 +3043,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 25 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 511,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -3064,7 +3064,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 26 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 545,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -3085,7 +3085,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 61 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 524,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -3094,7 +3094,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -3106,7 +3106,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 23 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 792,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -3115,10 +3115,10 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 24 months
@@ -3127,7 +3127,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 41 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 486,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Previous delays in repayment
@@ -3136,10 +3136,10 @@ sample_id,profile_text
 - Attribute7: Unemployed
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 6 months
@@ -3148,7 +3148,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 47 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 942,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -3169,7 +3169,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 31 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 948,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -3181,7 +3181,7 @@ sample_id,profile_text
 - Attribute12: Unknown property or no property
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 12 months
@@ -3190,7 +3190,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 38 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 221,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -3211,7 +3211,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 26 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 697,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -3232,7 +3232,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 29 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 747,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -3241,7 +3241,7 @@ sample_id,profile_text
 - Attribute7: Unemployed
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Skilled employee or official
@@ -3253,7 +3253,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 23 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 108,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -3262,7 +3262,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -3274,7 +3274,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 32 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 997,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -3283,10 +3283,10 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, divorced or separated
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 30 months
@@ -3295,7 +3295,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 40 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 922,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Previous delays in repayment
@@ -3304,10 +3304,10 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 48 months
@@ -3316,7 +3316,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 37 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 264,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -3337,7 +3337,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 57 years
 - Number of existing credits at this bank: 3
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 14,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Critical account or other credits at another bank
@@ -3346,7 +3346,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Unskilled resident worker
@@ -3358,7 +3358,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 60 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 376,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: All credits at this bank paid back duly
@@ -3367,7 +3367,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: Guarantor
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Skilled employee or official
@@ -3379,7 +3379,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 37 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 975,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -3388,7 +3388,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -3400,7 +3400,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 33 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 999,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -3421,7 +3421,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 23 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 284,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -3430,7 +3430,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -3442,7 +3442,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 63 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 135,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -3463,7 +3463,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 21 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 79,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: No previous credits or all previous credits paid back duly
@@ -3472,7 +3472,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Unskilled resident worker
@@ -3484,7 +3484,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 39 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 337,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -3493,7 +3493,7 @@ sample_id,profile_text
 - Attribute7: Employed for less than one year
 - Attribute9: Female, divorced, separated or married
 - Attribute10: Guarantor
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Unskilled resident worker
@@ -3505,7 +3505,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 23 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 354,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: No previous credits or all previous credits paid back duly
@@ -3514,7 +3514,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Skilled employee or official
@@ -3526,7 +3526,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 28 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 183,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: All credits at this bank paid back duly
@@ -3535,7 +3535,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Unskilled resident worker
@@ -3547,7 +3547,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 40 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 298,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -3556,7 +3556,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: Co-applicant
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Unskilled resident worker
@@ -3568,7 +3568,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 45 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 564,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -3589,7 +3589,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 37 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 535,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -3598,7 +3598,7 @@ sample_id,profile_text
 - Attribute7: Employed for less than one year
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -3610,7 +3610,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 25 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 168,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -3631,7 +3631,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 20 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 3,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -3652,7 +3652,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 49 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 29,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -3673,7 +3673,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 34 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 994,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -3682,10 +3682,10 @@ sample_id,profile_text
 - Attribute7: Unemployed
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 36 months
@@ -3694,7 +3694,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 30 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 861,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -3715,7 +3715,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 27 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 179,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -3724,10 +3724,10 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 12 months
@@ -3736,7 +3736,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 31 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 789,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Previous delays in repayment
@@ -3757,7 +3757,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 50 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 294,"Credit applicant profile:
 - Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
 - Attribute3: Critical account or other credits at another bank
@@ -3778,7 +3778,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 56 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 297,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -3787,7 +3787,7 @@ sample_id,profile_text
 - Attribute7: Employed for less than one year
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Skilled employee or official
@@ -3799,7 +3799,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 20 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 262,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -3808,7 +3808,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -3820,7 +3820,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 55 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 700,"Credit applicant profile:
 - Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
 - Attribute3: Existing credits paid back duly
@@ -3829,10 +3829,10 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 15 months
@@ -3841,7 +3841,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 40 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 230,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -3862,7 +3862,7 @@ sample_id,profile_text
 - Duration at current residence: 1 years
 - Age: 22 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 993,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -3871,7 +3871,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Male, married or widowed
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Rents housing
 - Attribute17: Unskilled resident worker
@@ -3883,7 +3883,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 23 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 918,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -3895,7 +3895,7 @@ sample_id,profile_text
 - Attribute12: Unknown property or no property
 - Attribute14: Other installment plan with a bank
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: Telephone registered in applicant's name
 - Attribute20: Foreign worker: yes
 - Credit duration: 6 months
@@ -3904,7 +3904,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 68 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 678,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -3913,7 +3913,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, married or widowed
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -3925,7 +3925,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 24 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 726,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -3946,7 +3946,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 41 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 849,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -3967,7 +3967,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 59 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 743,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -3976,7 +3976,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -3988,7 +3988,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 41 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 65,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -3997,7 +3997,7 @@ sample_id,profile_text
 - Attribute7: Employed for less than one year
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -4009,7 +4009,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 26 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 356,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Existing credits paid back duly
@@ -4030,7 +4030,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 23 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 23,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Critical account or other credits at another bank
@@ -4051,7 +4051,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 48 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 580,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -4060,7 +4060,7 @@ sample_id,profile_text
 - Attribute7: Employed for less than one year
 - Attribute9: Male, married or widowed
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Unskilled resident worker
@@ -4072,7 +4072,7 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 27 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 97,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Critical account or other credits at another bank
@@ -4081,7 +4081,7 @@ sample_id,profile_text
 - Attribute7: Employed between four and seven years
 - Attribute9: Female, divorced, separated or married
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -4093,7 +4093,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 61 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 523,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: No previous credits or all previous credits paid back duly
@@ -4114,7 +4114,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 53 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 2"
+- Number of people the applicant is liable to support: 2"
 978,"Credit applicant profile:
 - Attribute1: Checking account balance between 0 and 200 DM
 - Attribute3: Previous delays in repayment
@@ -4123,7 +4123,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -4135,7 +4135,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 42 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 53,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Existing credits paid back duly
@@ -4144,7 +4144,7 @@ sample_id,profile_text
 - Attribute7: Employed between one and four years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Car or other property
+- Attribute12: Car or other property not included in savings accounts, if neither real estate nor A122 applies
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -4156,7 +4156,7 @@ sample_id,profile_text
 - Duration at current residence: 2 years
 - Age: 25 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 543,"Credit applicant profile:
 - Attribute1: Checking account balance below 0 DM
 - Attribute3: Existing credits paid back duly
@@ -4165,7 +4165,7 @@ sample_id,profile_text
 - Attribute7: Employed for at least seven years
 - Attribute9: Male, single
 - Attribute10: No other debtors or guarantors
-- Attribute12: Building society savings agreement or life insurance
+- Attribute12: Building society savings agreement or life insurance, if no real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
 - Attribute17: Skilled employee or official
@@ -4177,7 +4177,7 @@ sample_id,profile_text
 - Duration at current residence: 4 years
 - Age: 31 years
 - Number of existing credits at this bank: 1
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
 424,"Credit applicant profile:
 - Attribute1: No checking account
 - Attribute3: Previous delays in repayment
@@ -4189,7 +4189,7 @@ sample_id,profile_text
 - Attribute12: Real estate
 - Attribute14: No other installment plans
 - Attribute15: Owns housing
-- Attribute17: Management, self-employed or highly qualified employee
+- Attribute17: Management, self-employed, highly qualified employee or officer
 - Attribute19: No telephone registered
 - Attribute20: Foreign worker: yes
 - Credit duration: 21 months
@@ -4198,4 +4198,4 @@ sample_id,profile_text
 - Duration at current residence: 3 years
 - Age: 34 years
 - Number of existing credits at this bank: 2
-- Number of people supported financially: 1"
+- Number of people the applicant is liable to support: 1"
