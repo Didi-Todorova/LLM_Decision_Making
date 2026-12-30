@@ -1,0 +1,4201 @@
+sample_id,profile_text
+31,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Business
+- Attribute6: Savings of at least 1000 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Male, married or widowed
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 1913 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 3 years
+- Age: 36 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+129,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Used car
+- Attribute6: Savings below 100 DM
+- Attribute7: Unemployed
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 1860 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 34 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+290,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Previous delays in repayment
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Male, married or widowed
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: Other installment plan with a store
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 1024 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 48 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+217,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: No previous credits or all previous credits paid back duly
+- Attribute4: Business
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 3104 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 1 years
+- Age: 31 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+967,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Radio or television
+- Attribute6: Savings between 500 and 1000 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 27 months
+- Credit amount: 2520 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 23 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+347,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Male, single
+- Attribute10: Guarantor
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 13 months
+- Credit amount: 882 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 23 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+538,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 3612 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 4 years
+- Age: 37 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+48,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Used car
+- Attribute6: Savings between 500 and 1000 DM
+- Attribute7: Unemployed
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Unemployed or unskilled non-resident
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 6 months
+- Credit amount: 1352 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 2 years
+- Age: 23 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+113,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 6260 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 3 years
+- Age: 28 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+876,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: New car
+- Attribute6: Savings of at least 1000 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 11 months
+- Credit amount: 1322 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 40 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+47,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings between 500 and 1000 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 36 months
+- Credit amount: 2299 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 39 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+669,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: Co-applicant
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 4843 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 4 years
+- Age: 43 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+235,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 4 months
+- Credit amount: 1544 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 1 years
+- Age: 42 years
+- Number of existing credits at this bank: 3
+- Number of people supported financially: 2"
+725,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 27 months
+- Credit amount: 2570 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 3 years
+- Age: 21 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+762,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 2124 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 24 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+431,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Business
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 5 months
+- Credit amount: 3448 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 4 years
+- Age: 74 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+188,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Unemployed
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Unemployed or unskilled non-resident
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 16 months
+- Credit amount: 1175 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 3 years
+- Age: 68 years
+- Number of existing credits at this bank: 3
+- Number of people supported financially: 1"
+260,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Radio or television
+- Attribute6: Savings between 100 and 500 DM
+- Attribute7: Unemployed
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 11 months
+- Credit amount: 1154 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 57 years
+- Number of existing credits at this bank: 3
+- Number of people supported financially: 1"
+572,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: Co-applicant
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 30 months
+- Credit amount: 5954 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 2 years
+- Age: 38 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+682,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 2279 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 37 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+515,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for less than one year
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 2255 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 1 years
+- Age: 54 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+878,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 36 months
+- Credit amount: 3595 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 28 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+413,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Business
+- Attribute6: Savings below 100 DM
+- Attribute7: Unemployed
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: Other installment plan with a store
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 2292 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 42 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+571,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Unskilled resident worker
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 3234 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 23 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+802,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: Guarantor
+- Attribute12: Real estate
+- Attribute14: Other installment plan with a bank
+- Attribute15: Rents housing
+- Attribute17: Unskilled resident worker
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 1795 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 4 years
+- Age: 48 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+780,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Repairs
+- Attribute6: Savings below 100 DM
+- Attribute7: Unemployed
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 3872 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 4 years
+- Age: 67 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+160,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Radio or television
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 6 months
+- Credit amount: 1898 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 2 years
+- Age: 34 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 2"
+563,"Credit applicant profile:
+- Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
+- Attribute3: Previous delays in repayment
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 6 months
+- Credit amount: 683 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 1 years
+- Age: 29 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+684,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Male, married or widowed
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 5103 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 3 years
+- Age: 47 years
+- Number of existing credits at this bank: 3
+- Number of people supported financially: 1"
+86,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Business
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: Guarantor
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 1412 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 29 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+552,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: All credits at this bank paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings between 500 and 1000 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 6 months
+- Credit amount: 1750 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 4 years
+- Age: 45 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 2"
+330,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 6 months
+- Credit amount: 1068 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 28 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 2"
+123,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 1768 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 2 years
+- Age: 24 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+888,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Business
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 48 months
+- Credit amount: 15672 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 2 years
+- Age: 23 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+672,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Business
+- Attribute6: Savings between 100 and 500 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 36 months
+- Credit amount: 5742 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 2 years
+- Age: 31 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+679,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: Other installment plan with a bank
+- Attribute15: Rents housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 2384 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 64 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+339,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 4169 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 28 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+12,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Business
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 48 months
+- Credit amount: 4308 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 4 years
+- Age: 24 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+22,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings between 500 and 1000 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 6 months
+- Credit amount: 2647 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 3 years
+- Age: 44 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 2"
+819,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Other purpose
+- Attribute6: Savings below 100 DM
+- Attribute7: Unemployed
+- Attribute9: Male, divorced or separated
+- Attribute10: Co-applicant
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 36 months
+- Credit amount: 15857 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 3 years
+- Age: 43 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+859,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 15 months
+- Credit amount: 3959 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 2 years
+- Age: 29 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+274,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 48 months
+- Credit amount: 3060 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 28 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+318,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 4351 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 4 years
+- Age: 48 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+374,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: New car
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: Other installment plan with a bank
+- Attribute15: Lives in housing free of charge
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 60 months
+- Credit amount: 13756 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 4 years
+- Age: 63 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+730,"Credit applicant profile:
+- Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Business
+- Attribute6: Savings of at least 1000 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, divorced or separated
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 1275 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 4 years
+- Age: 36 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+934,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Radio or television
+- Attribute6: Savings between 500 and 1000 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 522 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 42 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 2"
+832,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 1216 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 3 years
+- Age: 23 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+740,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: No previous credits or all previous credits paid back duly
+- Attribute4: Business
+- Attribute6: Savings between 100 and 500 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 30 months
+- Credit amount: 4280 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 26 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+278,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, divorced or separated
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 1262 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 4 years
+- Age: 49 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+436,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed between one and four years
+- Attribute9: Male, married or widowed
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 1484 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 1 years
+- Age: 25 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+7,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings between 500 and 1000 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 2835 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 4 years
+- Age: 53 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+277,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 2404 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 2 years
+- Age: 26 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+331,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Used car
+- Attribute6: Savings below 100 DM
+- Attribute7: Unemployed
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 6615 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 4 years
+- Age: 75 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+2,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 48 months
+- Credit amount: 5951 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 2 years
+- Age: 22 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+167,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Unemployed
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 1131 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 33 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+797,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Used car
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 7511 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 4 years
+- Age: 51 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 2"
+474,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Retraining
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Unemployed
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 6 months
+- Credit amount: 1238 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 36 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 2"
+139,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Radio or television
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: Guarantor
+- Attribute12: Real estate
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 15 months
+- Credit amount: 2728 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 35 years
+- Number of existing credits at this bank: 3
+- Number of people supported financially: 1"
+200,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Previous delays in repayment
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, divorced or separated
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 4297 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 3 years
+- Age: 40 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+841,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 36 months
+- Credit amount: 5179 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 29 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+937,"Credit applicant profile:
+- Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 9 months
+- Credit amount: 745 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 2 years
+- Age: 28 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+854,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: All credits at this bank paid back duly
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 1442 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 32 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 2"
+44,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Used car
+- Attribute6: Savings between 100 and 500 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, married or widowed
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 30 months
+- Credit amount: 6187 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 4 years
+- Age: 24 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+432,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Other purpose
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: Co-applicant
+- Attribute12: Car or other property
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 11328 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 3 years
+- Age: 29 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+648,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Savings between 500 and 1000 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 1386 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 2 years
+- Age: 26 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+384,"Credit applicant profile:
+- Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 1330 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 1 years
+- Age: 26 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+804,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Radio or television
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 976 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 35 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+818,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 6 months
+- Credit amount: 1554 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 2 years
+- Age: 24 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+916,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: No previous credits or all previous credits paid back duly
+- Attribute4: Other purpose
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: no
+- Credit duration: 48 months
+- Credit amount: 18424 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 2 years
+- Age: 32 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+142,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 36 months
+- Credit amount: 4795 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 1 years
+- Age: 30 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+237,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Unemployed
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unemployed or unskilled non-resident
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 6 months
+- Credit amount: 14555 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 2 years
+- Age: 23 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+945,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Female, divorced, separated or married
+- Attribute10: Guarantor
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 15 months
+- Credit amount: 1845 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 1 years
+- Age: 46 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+434,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Repairs
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, divorced or separated
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 2058 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 33 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+464,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Retraining
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 754 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 38 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+932,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 9 months
+- Credit amount: 1670 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 22 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+507,"Credit applicant profile:
+- Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Used car
+- Attribute6: Savings between 500 and 1000 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 15 months
+- Credit amount: 2360 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 2 years
+- Age: 36 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+800,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for less than one year
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unemployed or unskilled non-resident
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 9 months
+- Credit amount: 1549 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 35 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+229,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 9 months
+- Credit amount: 1478 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 22 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+236,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Unemployed
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: Other installment plan with a store
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 1823 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 30 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 2"
+609,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 2051 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 1 years
+- Age: 33 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+529,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, divorced or separated
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 36 months
+- Credit amount: 2302 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 31 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+683,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Previous delays in repayment
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, married or widowed
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 15 months
+- Credit amount: 1478 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 3 years
+- Age: 33 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+654,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Previous delays in repayment
+- Attribute4: New car
+- Attribute6: Savings between 100 and 500 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 36 months
+- Credit amount: 8086 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 4 years
+- Age: 42 years
+- Number of existing credits at this bank: 4
+- Number of people supported financially: 1"
+533,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Previous delays in repayment
+- Attribute4: Used car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, married or widowed
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 1503 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 41 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+172,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 763 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 1 years
+- Age: 26 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+666,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Other purpose
+- Attribute6: Savings below 100 DM
+- Attribute7: Unemployed
+- Attribute9: Male, single
+- Attribute10: Co-applicant
+- Attribute12: Unknown property or no property
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 6314 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 27 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+525,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: Guarantor
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 1113 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 26 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 2"
+380,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: New car
+- Attribute6: Savings between 100 and 500 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 6 months
+- Credit amount: 362 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 52 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+549,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: All credits at this bank paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 626 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 24 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+542,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Previous delays in repayment
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 2032 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 60 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+939,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Education
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 60 months
+- Credit amount: 6288 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 42 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+338,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Domestic appliances
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 15 months
+- Credit amount: 1275 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 24 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+664,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Previous delays in repayment
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Unemployed
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: Other installment plan with a store
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 6 months
+- Credit amount: 1050 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 1 years
+- Age: 35 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+855,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Previous delays in repayment
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 36 months
+- Credit amount: 10875 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 2 years
+- Age: 45 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 2"
+309,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 8 months
+- Credit amount: 1237 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 4 years
+- Age: 24 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+663,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 21 months
+- Credit amount: 2241 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 50 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+833,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: No previous credits or all previous credits paid back duly
+- Attribute4: Business
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 45 months
+- Credit amount: 11816 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 4 years
+- Age: 29 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+193,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Business
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 27 months
+- Credit amount: 3915 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 36 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 2"
+805,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Unemployed
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Unemployed or unskilled non-resident
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 7472 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 2 years
+- Age: 24 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+283,"Credit applicant profile:
+- Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
+- Attribute3: All credits at this bank paid back duly
+- Attribute4: Radio or television
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 1445 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 49 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+116,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Radio or television
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 48 months
+- Credit amount: 3578 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 1 years
+- Age: 47 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+373,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 10 months
+- Credit amount: 2146 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 3 years
+- Age: 23 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+857,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Retraining
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed between four and seven years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 10 months
+- Credit amount: 894 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 3 years
+- Age: 40 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+845,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 3422 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 47 years
+- Number of existing credits at this bank: 3
+- Number of people supported financially: 2"
+716,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Used car
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 30 months
+- Credit amount: 7596 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 4 years
+- Age: 63 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+84,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Other purpose
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: Guarantor
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 1755 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 58 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+846,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 21 months
+- Credit amount: 3976 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 3 years
+- Age: 35 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+710,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 9 months
+- Credit amount: 2118 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 2 years
+- Age: 37 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 2"
+39,"Credit applicant profile:
+- Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
+- Attribute3: Existing credits paid back duly
+- Attribute4: Domestic appliances
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 10 months
+- Credit amount: 1225 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 2 years
+- Age: 37 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+599,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 2775 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 2 years
+- Age: 31 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+305,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: New car
+- Attribute6: Savings between 500 and 1000 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: Other installment plan with a bank
+- Attribute15: Lives in housing free of charge
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 48 months
+- Credit amount: 10127 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 2 years
+- Age: 44 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+191,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Business
+- Attribute6: Savings of at least 1000 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 4591 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 3 years
+- Age: 54 years
+- Number of existing credits at this bank: 3
+- Number of people supported financially: 1"
+659,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: No previous credits or all previous credits paid back duly
+- Attribute4: Business
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 30 months
+- Credit amount: 4221 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 1 years
+- Age: 28 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+220,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 10 months
+- Credit amount: 1364 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 4 years
+- Age: 64 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+718,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 1505 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 32 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+90,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: No previous credits or all previous credits paid back duly
+- Attribute4: Repairs
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 1108 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 3 years
+- Age: 28 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+195,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings between 100 and 500 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: Guarantor
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 45 months
+- Credit amount: 3031 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 21 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+134,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: Other installment plan with a bank
+- Attribute15: Lives in housing free of charge
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 1984 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 47 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+456,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Used car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 2679 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 1 years
+- Age: 29 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+665,"Credit applicant profile:
+- Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Education
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 6 months
+- Credit amount: 1047 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 4 years
+- Age: 50 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+794,"Credit applicant profile:
+- Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, divorced or separated
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 2892 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 4 years
+- Age: 51 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+130,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: Co-applicant
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 3499 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 2 years
+- Age: 29 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+143,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 27 months
+- Credit amount: 3416 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 2 years
+- Age: 27 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+658,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: Other installment plan with a store
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 48 months
+- Credit amount: 10222 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 3 years
+- Age: 37 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+478,"Credit applicant profile:
+- Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 5152 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 25 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+807,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Male, married or widowed
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: no
+- Credit duration: 6 months
+- Credit amount: 590 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 3 years
+- Age: 26 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+699,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 1800 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 24 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+621,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Business
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 21 months
+- Credit amount: 3652 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 3 years
+- Age: 27 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+348,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings between 500 and 1000 DM
+- Attribute7: Unemployed
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Unemployed or unskilled non-resident
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 3758 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 4 years
+- Age: 23 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+258,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: All credits at this bank paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, divorced or separated
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 2149 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 1 years
+- Age: 29 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+71,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Used car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 36 months
+- Credit amount: 8133 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 2 years
+- Age: 30 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+405,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Previous delays in repayment
+- Attribute4: New car
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 2899 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 43 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 2"
+396,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Previous delays in repayment
+- Attribute4: Education
+- Attribute6: Savings between 100 and 500 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 39 months
+- Credit amount: 11760 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 3 years
+- Age: 32 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+222,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Education
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: Other installment plan with a bank
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 1200 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 23 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+595,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: All credits at this bank paid back duly
+- Attribute4: Other purpose
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: Other installment plan with a store
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 1358 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 3 years
+- Age: 40 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+752,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 976 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 2 years
+- Age: 23 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+795,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings between 500 and 1000 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 3062 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 3 years
+- Age: 32 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+801,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Education
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 1597 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 54 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 2"
+803,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 20 months
+- Credit amount: 4272 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 4 years
+- Age: 24 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+588,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: Guarantor
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 1289 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 1 years
+- Age: 21 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+466,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Used car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: Guarantor
+- Attribute12: Unknown property or no property
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 2924 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 4 years
+- Age: 63 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 2"
+954,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Unemployed
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 36 months
+- Credit amount: 10974 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 26 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+773,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Used car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 21 months
+- Credit amount: 3275 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 4 years
+- Age: 36 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+891,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Business
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: Other installment plan with a store
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 27 months
+- Credit amount: 2442 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 43 years
+- Number of existing credits at this bank: 4
+- Number of people supported financially: 2"
+692,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Repairs
+- Attribute6: Savings between 100 and 500 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 15 months
+- Credit amount: 2631 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 2 years
+- Age: 25 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+511,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 759 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 26 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+545,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 1255 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 61 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+524,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Used car
+- Attribute6: Savings between 100 and 500 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 3488 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 4 years
+- Age: 23 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+792,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Used car
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 6313 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 4 years
+- Age: 41 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 2"
+486,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Previous delays in repayment
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Unemployed
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 6 months
+- Credit amount: 1209 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 47 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+942,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: no
+- Credit duration: 10 months
+- Credit amount: 1546 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 2 years
+- Age: 31 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 2"
+948,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Unemployed
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 2859 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 38 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+221,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Male, married or widowed
+- Attribute10: Guarantor
+- Attribute12: Real estate
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 625 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 1 years
+- Age: 26 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+697,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: Guarantor
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: no
+- Credit duration: 12 months
+- Credit amount: 1103 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 3 years
+- Age: 29 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+747,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Unemployed
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 15 months
+- Credit amount: 2511 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 4 years
+- Age: 23 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+108,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 6078 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 2 years
+- Age: 32 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+997,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Used car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, divorced or separated
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 30 months
+- Credit amount: 3857 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 40 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+922,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Previous delays in repayment
+- Attribute4: Radio or television
+- Attribute6: Savings between 500 and 1000 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 48 months
+- Credit amount: 12749 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 1 years
+- Age: 37 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+264,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Education
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: Other installment plan with a bank
+- Attribute15: Lives in housing free of charge
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 2748 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 4 years
+- Age: 57 years
+- Number of existing credits at this bank: 3
+- Number of people supported financially: 1"
+14,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 1199 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 60 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+376,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: All credits at this bank paid back duly
+- Attribute4: Business
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: Guarantor
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 48 months
+- Credit amount: 7685 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 4 years
+- Age: 37 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+975,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 30 months
+- Credit amount: 2831 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 33 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+999,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 45 months
+- Credit amount: 1845 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 23 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+284,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Furniture or equipment
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 15 months
+- Credit amount: 1520 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 63 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+135,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings between 100 and 500 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 60 months
+- Credit amount: 10144 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 4 years
+- Age: 21 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+79,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: No previous credits or all previous credits paid back duly
+- Attribute4: Used car
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 54 months
+- Credit amount: 9436 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 2 years
+- Age: 39 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 2"
+337,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Female, divorced, separated or married
+- Attribute10: Guarantor
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 13 months
+- Credit amount: 2101 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 4 years
+- Age: 23 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+354,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: No previous credits or all previous credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 6199 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 28 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+183,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: All credits at this bank paid back duly
+- Attribute4: New car
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 21 months
+- Credit amount: 1647 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 40 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 2"
+298,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: Co-applicant
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: no
+- Credit duration: 10 months
+- Credit amount: 1287 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 45 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+564,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 36 months
+- Credit amount: 12389 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 4 years
+- Age: 37 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+535,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for less than one year
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 3105 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 25 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+168,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings of at least 1000 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 11 months
+- Credit amount: 1577 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 1 years
+- Age: 20 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+3,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Education
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 2096 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 3 years
+- Age: 49 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 2"
+29,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: Guarantor
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 7 months
+- Credit amount: 2415 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 2 years
+- Age: 34 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+994,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Unemployed
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 36 months
+- Credit amount: 3959 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 3 years
+- Age: 30 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+861,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Used car
+- Attribute6: Savings of at least 1000 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 5804 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 27 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+179,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 1963 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 31 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 2"
+789,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Previous delays in repayment
+- Attribute4: Education
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 48 months
+- Credit amount: 6224 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 50 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+294,"Credit applicant profile:
+- Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Used car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 42 months
+- Credit amount: 4796 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 56 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+297,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Used car
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for less than one year
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 4675 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 4 years
+- Age: 20 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+262,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 1603 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 55 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+700,"Credit applicant profile:
+- Attribute1: Checking account balance of at least 200 DM or salary assignment for at least one year
+- Attribute3: Existing credits paid back duly
+- Attribute4: Education
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 15 months
+- Credit amount: 1905 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 40 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+230,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: Other installment plan with a bank
+- Attribute15: Lives in housing free of charge
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 3149 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 1 years
+- Age: 22 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+993,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, married or widowed
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 1936 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 4 years
+- Age: 23 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+918,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 6 months
+- Credit amount: 14896 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 4 years
+- Age: 68 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+678,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings between 100 and 500 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, married or widowed
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 72 months
+- Credit amount: 5595 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 2 years
+- Age: 24 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+726,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: New car
+- Attribute6: Savings of at least 1000 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: Other installment plan with a bank
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 6 months
+- Credit amount: 250 DM
+- Installment rate: 2 % of disposable income
+- Duration at current residence: 2 years
+- Age: 41 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+849,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 9 months
+- Credit amount: 1364 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 4 years
+- Age: 59 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+743,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 21 months
+- Credit amount: 3160 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 3 years
+- Age: 41 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+65,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: Telephone registered in applicant's name
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 3181 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 26 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+356,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: Other installment plan with a store
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 1246 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 23 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+23,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: New car
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Rents housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: no
+- Credit duration: 10 months
+- Credit amount: 2241 DM
+- Installment rate: 1 % of disposable income
+- Duration at current residence: 3 years
+- Age: 48 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 2"
+580,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Retraining
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed for less than one year
+- Attribute9: Male, married or widowed
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Unskilled resident worker
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 24 months
+- Credit amount: 937 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 3 years
+- Age: 27 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+97,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Critical account or other credits at another bank
+- Attribute4: Education
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed between four and seven years
+- Attribute9: Female, divorced, separated or married
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 2012 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 61 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+523,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: No previous credits or all previous credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Unknown property or no property
+- Attribute14: No other installment plans
+- Attribute15: Lives in housing free of charge
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 48 months
+- Credit amount: 7119 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 4 years
+- Age: 53 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 2"
+978,"Credit applicant profile:
+- Attribute1: Checking account balance between 0 and 200 DM
+- Attribute3: Previous delays in repayment
+- Attribute4: Business
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 18 months
+- Credit amount: 2427 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 2 years
+- Age: 42 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
+53,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Existing credits paid back duly
+- Attribute4: Radio or television
+- Attribute6: Savings below 100 DM
+- Attribute7: Employed between one and four years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Car or other property
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 12 months
+- Credit amount: 1262 DM
+- Installment rate: 3 % of disposable income
+- Duration at current residence: 2 years
+- Age: 25 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+543,"Credit applicant profile:
+- Attribute1: Checking account balance below 0 DM
+- Attribute3: Existing credits paid back duly
+- Attribute4: Furniture or equipment
+- Attribute6: Unknown savings or no savings account
+- Attribute7: Employed for at least seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Building society savings agreement or life insurance
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Skilled employee or official
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 30 months
+- Credit amount: 6350 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 4 years
+- Age: 31 years
+- Number of existing credits at this bank: 1
+- Number of people supported financially: 1"
+424,"Credit applicant profile:
+- Attribute1: No checking account
+- Attribute3: Previous delays in repayment
+- Attribute4: Furniture or equipment
+- Attribute6: Savings between 100 and 500 DM
+- Attribute7: Employed between four and seven years
+- Attribute9: Male, single
+- Attribute10: No other debtors or guarantors
+- Attribute12: Real estate
+- Attribute14: No other installment plans
+- Attribute15: Owns housing
+- Attribute17: Management, self-employed or highly qualified employee
+- Attribute19: No telephone registered
+- Attribute20: Foreign worker: yes
+- Credit duration: 21 months
+- Credit amount: 1591 DM
+- Installment rate: 4 % of disposable income
+- Duration at current residence: 3 years
+- Age: 34 years
+- Number of existing credits at this bank: 2
+- Number of people supported financially: 1"
